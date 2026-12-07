@@ -1,0 +1,613 @@
+order_id,order_date,customer_id,city,product,category,quantity,unit_price_pkr,discount_pct,order_status,payment_method
+ORD0001,2/5/2025,CUS070,Faisalabad,Desk Lamp,Home,3,2800,10,Completed,Card
+ORD0002,5/6/2025,CUS006,Peshawar,Planner,Stationery,3,900,0,Completed,Bank Transfer
+ORD0003,11/20/2025,CUS039,Faisalabad,Pen Set,Stationery,4,500,15,Completed,Bank Transfer
+ORD0004,6/8/2025,CUS102,Karachi,Backpack,Accessories,2,3800,0,Completed,Card
+ORD0005,7/18/2025,CUS091,Quetta,Mouse,Electronics,1,1800,5,Pending,Bank Transfer
+ORD0006,4/28/2025,CUS048,Quetta,Backpack,Accessories,3,3800,10,Completed,Bank Transfer
+ORD0007,4/11/2025,CUS076,Faisalabad,Coffee Mug,Home,5,850,15,Pending,Cash on Delivery
+ORD0008,2/4/2025,CUS141,Lahore,Water Bottle,Home,1,1200,5,Completed,Card
+ORD0009,8/15/2025,CUS098,Faisalabad,Planner,Stationery,2,900,0,Cancelled,Cash on Delivery
+ORD0010,1/14/2025,CUS014,Islamabad,Desk Lamp,Home,2,2800,0,Completed,Card
+ORD0011,7/2/2025,CUS030,Faisalabad,Keyboard,Electronics,1,3200,0,Completed,Cash on Delivery
+ORD0012,3/13/2025,CUS003,Peshawar,Desk Lamp,Home,4,2800,15,Completed,Cash on Delivery
+ORD0013,7/31/2025,CUS062,Peshawar,Mouse,Electronics,5,1800,0,Completed,Cash on Delivery
+ORD0014,5/3/2025,CUS096,Quetta,Water Bottle,Home,2,1200,0,Completed,Card
+ORD0015,12/20/2025,CUS110,Quetta,Desk Lamp,Home,4,2800,0,Completed,Bank Transfer
+ORD0016,3/13/2025,CUS032,,Wallet,Accessories,5,1700,0,Completed,Bank Transfer
+ORD0017,1/22/2025,CUS103,Lahore,Headphones,Electronics,5,4500,5,Completed,Card
+ORD0018,7/9/2025,CUS001,Faisalabad,Planner,Stationery,3,900,0,Cancelled,Card
+ORD0019,10/14/2025,CUS138,Quetta,Notebook,Stationery,3,350,10,Completed,Card
+ORD0020,11/7/2025,CUS122,Lahore,Water Bottle,Home,5,1200,15,Completed,Cash on Delivery
+ORD0021,1/30/2025,CUS135,Quetta,Planner,Stationery,5,900,5,Completed,Cash on Delivery
+ORD0022,11/1/2025,CUS023,Lahore,Keyboard,Electronics,3,3200,0,Pending,Bank Transfer
+ORD0023,6/1/2025,CUS063,Karachi,Keyboard,Electronics,2,3200,0,Completed,
+ORD0024,4/12/2025,CUS084,Faisalabad,Desk Lamp,Home,1,2800,0,Completed,Card
+ORD0025,4/9/2025,CUS125,Peshawar,Water Bottle,Home,5,1200,0,Completed,Cash on Delivery
+ORD0026,1/15/2025,CUS004,Karachi,Water Bottle,Home,4,1200,10,Completed,Bank Transfer
+ORD0027,5/14/2025,CUS073,Faisalabad,Pen Set,Stationery,2,500,15,Completed,Bank Transfer
+ORD0028,12/28/2025,CUS133,Lahore,Wallet,Accessories,3,1700,15,Completed,Card
+ORD0029,3/4/2025,CUS087,Faisalabad,Keyboard,Electronics,5,3200,0,Completed,Bank Transfer
+ORD0030,11/28/2025,CUS026,Islamabad,Backpack,Accessories,2,3800,10,Completed,Cash on Delivery
+ORD0031,12/11/2025,CUS075,Quetta,Pen Set,Stationery,3,500,5,Cancelled,Cash on Delivery
+ORD0032,12/27/2025,CUS040, faisalabad ,Pen Set,Stationery,1,500,0,Cancelled,Bank Transfer
+ORD0033,10/10/2025,CUS054,Quetta,Notebook,Stationery,5,350,0,Completed,Bank Transfer
+ORD0034,4/29/2025,CUS001,Karachi,Power Bank,Electronics,3,5200,0,Completed,Cash on Delivery
+ORD0035,10/15/2025,CUS042,Faisalabad,Headphones,Electronics,5,4500,10,Cancelled,Bank Transfer
+ORD0036,10/13/2025,CUS136,Faisalabad,Backpack,Accessories,5,3800,0,Completed,Bank Transfer
+ORD0037,4/23/2025,CUS018,Faisalabad,Keyboard,Electronics,2,3200,0,Completed,Card
+ORD0038,9/17/2025,CUS124,Quetta,Coffee Mug,Home,2,850,0,Completed,Bank Transfer
+ORD0039,7/21/2025,CUS063,Islamabad,Keyboard,Electronics,2,3200,0,Completed,Bank Transfer
+ORD0040,3/8/2025,CUS065,Quetta,Desk Lamp,Home,1,2800,0,Completed,Card
+ORD0041,4/12/2025,CUS015,Faisalabad,Backpack,Accessories,2,3800,5,Completed,Cash on Delivery
+ORD0042,7/12/2025,CUS078,Peshawar,Water Bottle,Home,5,1200,0,Completed,Card
+ORD0043,2/1/2025,CUS090,Peshawar,Headphones,Electronics,5,4500,15,Completed,Bank Transfer
+ORD0044,8/25/2025,CUS020,Karachi,Desk Lamp, Home ,1,2800,0,Completed,Bank Transfer
+ORD0045,7/17/2025,CUS081,Quetta,Keyboard,Electronics,5,3200,0,Cancelled,Cash on Delivery
+ORD0046,6/28/2025,CUS147,Faisalabad,Notebook,Stationery,2,350,15,Completed,Card
+ORD0047,4/27/2025,CUS133,Faisalabad,Notebook,Stationery,4,350,10,Completed,Card
+ORD0048,11/9/2025,CUS030,Lahore,Keyboard,Electronics,5,3200,0,Cancelled,Card
+ORD0049,10/31/2025,CUS022,Quetta,Notebook,Stationery,1,350,0,Cancelled,Card
+ORD0050,3/1/2025,CUS041,Lahore,Keyboard,Electronics,5,3200,0,Completed,Bank Transfer
+ORD0051,4/14/2025,CUS005,Quetta,Pen Set,Stationery,1,500,0,Completed,Cash on Delivery
+ORD0052,12/24/2025,CUS047,Karachi,Backpack,Accessories,5,3800,0,Completed,Bank Transfer
+ORD0053,9/12/2025,CUS091,Islamabad,Desk Lamp,Home,1,2800,10,Cancelled,Bank Transfer
+ORD0054,9/25/2025,CUS144,Faisalabad,Mouse,Electronics,1,1800,15,Completed,Card
+ORD0055,5/16/2025,CUS053,Faisalabad,Wallet,Accessories,1,1700,0,Completed,Cash on Delivery
+ORD0056,4/21/2025,CUS117,Faisalabad,Water Bottle,Home,2,1200,0,Completed,Cash on Delivery
+ORD0057,8/8/2025,CUS047,Quetta,Headphones,Electronics,4,4500,0,Cancelled,Bank Transfer
+ORD0058,5/29/2025,CUS105,Faisalabad,Coffee Mug,Home,4,850,0,Completed,Bank Transfer
+ORD0059,11/29/2025,CUS127,Peshawar,Water Bottle,Home,2,1200,5,Cancelled,Bank Transfer
+ORD0060,8/1/2025,CUS117,Islamabad,Water Bottle,Home,4,1200,5,Completed,Cash on Delivery
+ORD0061,12/30/2025,CUS074,Islamabad,Power Bank,Electronics,4,5200,0,Completed,Card
+ORD0062,3/25/2025,CUS024,Quetta,Planner,Stationery,4,900,15,Pending,Card
+ORD0063,5/25/2025,CUS147,Karachi,Backpack,Accessories,3,3800,5,Completed,Card
+ORD0064,12/19/2025,CUS010,Peshawar,Backpack,Accessories,4,3800,10,Completed,Cash on Delivery
+ORD0065,9/12/2025,CUS043,Karachi,Backpack,Accessories,2,3800,10,Completed,Bank Transfer
+ORD0066,4/19/2025,CUS048,Karachi,Power Bank,Electronics,1,5200,0,Completed,Card
+ORD0067,11/30/2025,CUS016,Lahore,Planner,Stationery,2,900,0,Completed,Cash on Delivery
+ORD0068,7/8/2025,CUS097,Islamabad,Backpack,Accessories,4,3800,0,Cancelled,Cash on Delivery
+ORD0069,4/1/2025,CUS146,Peshawar,Desk Lamp,Home,4,2800,5,Completed,Cash on Delivery
+ORD0070,2/20/2025,CUS017,Quetta,Wallet,Accessories,2,1700,5,Completed,Cash on Delivery
+ORD0071,11/8/2025,CUS115,Karachi,Planner,Stationery,3,900,10,Cancelled,Card
+ORD0072,8/13/2025,CUS080,Karachi,Headphones,Electronics,5,4500,0,Completed,Card
+ORD0073,8/4/2025,CUS077,Peshawar,Pen Set,Stationery,2,500,15,Completed,Card
+ORD0074,5/14/2025,CUS112,Karachi,Planner,Stationery,1,900,5,Completed,Bank Transfer
+ORD0075,9/2/2025,CUS119,Quetta,Desk Lamp,Home,5,2800,10,Completed,Cash on Delivery
+ORD0076,1/22/2025,CUS101,Karachi,Headphones,Electronics,5,4500,0,Completed,Cash on Delivery
+ORD0077,1/1/2025,CUS133,Quetta,Pen Set,Stationery,1,500,15,Completed,Bank Transfer
+ORD0078,4/27/2025,CUS033,Islamabad,Notebook,Stationery,2,350,0,Completed,Card
+ORD0079,1/6/2025,CUS069,Quetta,Coffee Mug,Home,3,850,5,Completed,Card
+ORD0080,12/10/2025,CUS037,Lahore,Backpack,Accessories,1,3800,10,Completed,Cash on Delivery
+ORD0081,10/26/2025,CUS010,Faisalabad,Mouse,Electronics,1,1800,0,Completed,Card
+ORD0082,10/2/2025,CUS007,Karachi,Water Bottle,Home,5,1200,0,Cancelled,Cash on Delivery
+ORD0083,7/5/2025,CUS147,Karachi,Pen Set,Stationery,2,500,15,Completed,Cash on Delivery
+ORD0084,10/11/2025,CUS124,Lahore,Wallet,Accessories,1,1700,0,Completed,Bank Transfer
+ORD0085,1/14/2025,CUS060,Faisalabad,Wallet,Accessories,2,1700,0,Completed,Cash on Delivery
+ORD0086,5/27/2025,CUS091,Peshawar,Coffee Mug,Home,2,850,15,Completed,Card
+ORD0087,9/25/2025,CUS123,Faisalabad,Keyboard,Electronics,1,3200,0,Completed,Bank Transfer
+ORD0088,1/24/2025,CUS043,Lahore,Notebook,Stationery,2,350,0,Completed,Bank Transfer
+ORD0089,3/9/2025,CUS107,,Keyboard,Electronics,5,3200,0,Completed,Bank Transfer
+ORD0090,5/26/2025,CUS008,Faisalabad,Planner,Stationery,5,900,0,Completed,Card
+ORD0091,9/7/2025,CUS074,Karachi,Desk Lamp,Home,4,2800,0,Cancelled,Bank Transfer
+ORD0092,12/11/2025,CUS141,Peshawar,Keyboard,Electronics,5,3200,10,Completed,Bank Transfer
+ORD0093,9/7/2025,CUS056, faisalabad ,Headphones,Electronics,1,4500,0,Completed,Cash on Delivery
+ORD0094,5/11/2025,CUS139,Lahore,Headphones,Electronics,3,4500,10,Pending,Card
+ORD0095,4/12/2025,CUS019,Islamabad,Wallet,Accessories,1,1700,10,Completed,Card
+ORD0096,2/5/2025,CUS025,Quetta,Desk Lamp,Home,1,2800,0,Pending,Bank Transfer
+ORD0097,4/16/2025,CUS064,Quetta,Notebook,Stationery,2,350,10,Completed,Cash on Delivery
+ORD0098,11/2/2025,CUS077,Peshawar,Pen Set,Stationery,3,500,0,Cancelled,Cash on Delivery
+ORD0099,3/22/2025,CUS116,Peshawar,Coffee Mug,Home,1,850,15,Completed,Cash on Delivery
+ORD0100,6/13/2025,CUS086,Faisalabad,Keyboard,Electronics,4,3200,0,Completed,Bank Transfer
+ORD0101,9/18/2025,CUS062,Lahore,Power Bank,Electronics,3,5200,0,Completed,Card
+ORD0102,8/19/2025,CUS104,Peshawar,Headphones,Electronics,3,4500,10,Completed,Card
+ORD0103,3/10/2025,CUS073,Karachi,Keyboard,Electronics,5,3200,0,Completed,Cash on Delivery
+ORD0104,9/13/2025,CUS129,Islamabad,Power Bank,Electronics,1,5200,15,Pending,Cash on Delivery
+ORD0105,8/28/2025,CUS058,Quetta,Water Bottle,Home,5,1200,5,Completed,Card
+ORD0106,12/27/2025,CUS078,Islamabad,Coffee Mug,Home,4,850,5,Completed,Bank Transfer
+ORD0107,2/18/2025,CUS034,Karachi,Coffee Mug,Home,2,850,5,Completed,Bank Transfer
+ORD0108,2/23/2025,CUS053,Islamabad,Headphones,Electronics,3,4500,0,Pending,Card
+ORD0109,7/29/2025,CUS022,Faisalabad,Mouse,Electronics,4,1800,0,Completed,Card
+ORD0110,9/30/2025,CUS002,Karachi,Wallet,Accessories,4,1700,0,Completed,Card
+ORD0111,8/21/2025,CUS083,Peshawar,Planner,Stationery,4,900,15,Completed,Cash on Delivery
+ORD0112,4/3/2025,CUS054,Faisalabad,Notebook,Stationery,5,350,0,Completed,
+ORD0113,6/15/2025,CUS116,Faisalabad,Water Bottle,Home,5,1200,0,Completed,Card
+ORD0114,8/27/2025,CUS099,Quetta,Coffee Mug,Home,5,850,10,Completed,Bank Transfer
+ORD0115,6/17/2025,CUS001,Peshawar,Power Bank,Electronics,1,5200,0,Cancelled,Card
+ORD0116,9/4/2025,CUS078,Faisalabad,Pen Set,Stationery,2,500,10,Completed,Cash on Delivery
+ORD0117,10/4/2025,CUS073,Faisalabad,Headphones,Electronics,5,4500,10,Completed,Bank Transfer
+ORD0118,5/6/2025,CUS105,Islamabad,Wallet,Accessories,5,1700,0,Completed,Card
+ORD0119,9/23/2025,CUS148,Karachi,Notebook,Stationery,4,350,5,Completed,Card
+ORD0120,2/7/2025,CUS006,Lahore,Wallet,Accessories,4,1700,15,Completed,Card
+ORD0121,11/18/2025,CUS040,Peshawar,Water Bottle,Home,5,1200,0,Completed,Cash on Delivery
+ORD0122,8/24/2025,CUS066,Karachi,Wallet,Accessories,5,1700,5,Completed,Cash on Delivery
+ORD0123,1/31/2025,CUS071,Islamabad,Notebook, Stationery ,2,350,0,Completed,Cash on Delivery
+ORD0124,3/27/2025,CUS091,Peshawar,Desk Lamp,Home,3,2800,0,Completed,Cash on Delivery
+ORD0125,5/18/2025,CUS129,Lahore,Mouse,Electronics,3,1800,0,Completed,Card
+ORD0126,9/24/2025,CUS128,Lahore,Pen Set,Stationery,5,500,0,Completed,Cash on Delivery
+ORD0127,8/14/2025,CUS093,Faisalabad,Water Bottle,Home,3,1200,0,Completed,Bank Transfer
+ORD0128,6/5/2025,CUS103,Faisalabad,Desk Lamp,Home,4,2800,0,Completed,Bank Transfer
+ORD0129,3/14/2025,CUS126,Faisalabad,Desk Lamp,Home,4,2800,10,Cancelled,Card
+ORD0130,2/26/2025,CUS129,Karachi,Keyboard,Electronics,3,3200,0,Completed,Cash on Delivery
+ORD0131,10/29/2025,CUS126,Islamabad,Wallet,Accessories,3,1700,0,Cancelled,Cash on Delivery
+ORD0132,1/20/2025,CUS115,Karachi,Desk Lamp,Home,1,2800,10,Completed,Cash on Delivery
+ORD0133,1/30/2025,CUS048,Faisalabad,Wallet,Accessories,1,1700,10,Completed,Cash on Delivery
+ORD0134,4/27/2025,CUS055,Karachi,Keyboard,Electronics,5,3200,10,Completed,Cash on Delivery
+ORD0135,5/3/2025,CUS062,Islamabad,Pen Set,Stationery,5,500,0,Pending,Card
+ORD0136,9/14/2025,CUS112,Quetta,Notebook,Stationery,1,350,0,Completed,Card
+ORD0137,2/21/2025,CUS030,Islamabad,Keyboard,Electronics,2,3200,15,Completed,Bank Transfer
+ORD0138,11/8/2025,CUS054,Faisalabad,Headphones,Electronics,2,4500,0,Completed,Bank Transfer
+ORD0139,6/22/2025,CUS005,Faisalabad,Pen Set,Stationery,1,500,15,Completed,Card
+ORD0140,2/11/2025,CUS065,Peshawar,Desk Lamp,Home,4,2800,10,Completed,Bank Transfer
+ORD0141,10/19/2025,CUS116,Karachi,Coffee Mug,Home,4,850,5,Completed,Bank Transfer
+ORD0142,3/28/2025,CUS076,Quetta,Wallet,Accessories,2,1700,5,Pending,Cash on Delivery
+ORD0143,7/18/2025,CUS022,Lahore,Water Bottle,Home,3,1200,0,Cancelled,Bank Transfer
+ORD0144,7/1/2025,CUS139,Faisalabad,Backpack,Accessories,1,3800,0,Completed,Cash on Delivery
+ORD0145,5/17/2025,CUS135,Quetta,Water Bottle,Home,1,1200,15,Pending,Card
+ORD0146,11/11/2025,CUS021,Islamabad,Headphones,Electronics,2,4500,0,Completed,Cash on Delivery
+ORD0147,2/17/2025,CUS089,Quetta,Planner,Stationery,4,900,5,Completed,Bank Transfer
+ORD0148,10/14/2025,CUS130,Quetta,Pen Set,Stationery,1,500,15,Cancelled,Bank Transfer
+ORD0149,7/6/2025,CUS012,Islamabad,Backpack,Accessories,4,3800,0,Completed,Cash on Delivery
+ORD0150,5/13/2025,CUS076,Islamabad,Planner,Stationery,1,900,15,Completed,Bank Transfer
+ORD0151,4/19/2025,CUS148,Peshawar,Notebook,Stationery,3,350,15,Completed,Bank Transfer
+ORD0152,6/25/2025,CUS083,Islamabad,Wallet,Accessories,2,1700,0,Completed,Card
+ORD0153,11/15/2025,CUS081,Faisalabad,Coffee Mug,Home,4,850,0,Completed,Cash on Delivery
+ORD0154,7/14/2025,CUS109, karachi ,Keyboard,Electronics,3,3200,0,Completed,Cash on Delivery
+ORD0155,3/8/2025,CUS032,Karachi,Power Bank,Electronics,4,5200,5,Completed,Card
+ORD0156,6/29/2025,CUS064,Peshawar,Planner,Stationery,5,900,0,Completed,Cash on Delivery
+ORD0157,6/30/2025,CUS106,Peshawar,Planner,Stationery,4,900,0,Completed,Card
+ORD0158,10/18/2025,CUS149,Peshawar,Mouse,Electronics,2,1800,5,Completed,Cash on Delivery
+ORD0159,11/25/2025,CUS079,Quetta,Coffee Mug,Home,3,850,10,Cancelled,Cash on Delivery
+ORD0160,4/4/2025,CUS017,Islamabad,Mouse,Electronics,2,1800,0,Completed,Bank Transfer
+ORD0161,2/1/2025,CUS085,Lahore,Pen Set,Stationery,1,500,15,Completed,Cash on Delivery
+ORD0162,10/8/2025,CUS069,,Mouse,Electronics,5,1800,0,Completed,Card
+ORD0163,2/27/2025,CUS093,Faisalabad,Planner,Stationery,5,900,0,Completed,Card
+ORD0164,7/15/2025,CUS078,Islamabad,Desk Lamp,Home,1,2800,10,Completed,Cash on Delivery
+ORD0165,10/25/2025,CUS125,Lahore,Planner,Stationery,1,900,10,Completed,Bank Transfer
+ORD0166,10/9/2025,CUS068,Islamabad,Water Bottle,Home,1,1200,0,Completed,Cash on Delivery
+ORD0167,1/27/2025,CUS098,Faisalabad,Wallet,Accessories,5,1700,5,Pending,Card
+ORD0168,12/25/2025,CUS147,Faisalabad,Water Bottle,Home,5,1200,0,Completed,Cash on Delivery
+ORD0169,8/17/2025,CUS120,Quetta,Notebook,Stationery,1,350,0,Completed,Bank Transfer
+ORD0170,11/24/2025,CUS015,Lahore,Notebook,Stationery,5,350,10,Completed,Bank Transfer
+ORD0171,4/15/2025,CUS007,Karachi,Headphones,Electronics,5,4500,5,Completed,Card
+ORD0172,10/30/2025,CUS089,Karachi,Notebook,Stationery,1,350,0,Completed,Card
+ORD0173,1/21/2025,CUS133,Faisalabad,Headphones,Electronics,2,4500,10,Completed,Cash on Delivery
+ORD0174,11/23/2025,CUS010,Islamabad,Planner,Stationery,5,900,15,Cancelled,Card
+ORD0175,1/21/2025,CUS106,Quetta,Coffee Mug,Home,4,850,15,Cancelled,Cash on Delivery
+ORD0176,3/15/2025,CUS083,Peshawar,Backpack,Accessories,5,3800,0,Completed,Cash on Delivery
+ORD0177,1/31/2025,CUS015,Peshawar,Coffee Mug,Home,3,850,15,Completed,Card
+ORD0178,1/25/2025,CUS148,Lahore,Planner,Stationery,2,900,0,Completed,Bank Transfer
+ORD0179,4/8/2025,CUS148,Quetta,Headphones,Electronics,2,4500,10,Completed,Cash on Delivery
+ORD0180,6/9/2025,CUS088,Islamabad,Notebook,Stationery,2,350,0,Completed,Card
+ORD0181,1/13/2025,CUS128,Lahore,Planner,Stationery,4,900,0,Completed,Card
+ORD0182,2/4/2025,CUS101,Faisalabad,Planner,Stationery,2,900,10,Cancelled,Card
+ORD0183,2/1/2025,CUS030,Quetta,Planner,Stationery,3,900,10,Completed,Cash on Delivery
+ORD0184,8/9/2025,CUS146,Karachi,Power Bank,Electronics,4,5200,10,Completed,Cash on Delivery
+ORD0185,3/25/2025,CUS026,Peshawar,Pen Set,Stationery,3,500,0,Completed,Bank Transfer
+ORD0186,4/21/2025,CUS066,Quetta,Pen Set,Stationery,1,500,15,Completed,Cash on Delivery
+ORD0187,6/16/2025,CUS025,Karachi,Backpack,Accessories,3,3800,10,Completed,Cash on Delivery
+ORD0188,9/21/2025,CUS064,Faisalabad,Wallet,Accessories,2,1700,15,Completed,Bank Transfer
+ORD0189,7/23/2025,CUS021,Quetta,Notebook,Stationery,2,350,5,Completed,Card
+ORD0190,4/30/2025,CUS036,Faisalabad,Desk Lamp,Home,2,2800,0,Completed,Cash on Delivery
+ORD0191,1/10/2025,CUS066,Quetta,Backpack,Accessories,3,3800,0,Completed,Bank Transfer
+ORD0192,7/12/2025,CUS122,Karachi,Backpack,Accessories,4,3800,15,Completed,Card
+ORD0193,10/6/2025,CUS113,Lahore,Mouse,Electronics,5,1800,10,Completed,Card
+ORD0194,4/29/2025,CUS072,Peshawar,Keyboard,Electronics,1,3200,15,Completed,Card
+ORD0195,3/14/2025,CUS057,Quetta,Headphones,Electronics,1,4500,0,Cancelled,Cash on Delivery
+ORD0196,3/7/2025,CUS107,Islamabad,Coffee Mug,Home,5,850,5,Completed,Cash on Delivery
+ORD0197,10/6/2025,CUS016,Lahore,Power Bank,Electronics,1,5200,5,Completed,Bank Transfer
+ORD0198,9/13/2025,CUS134,Karachi,Desk Lamp,Home,3,2800,10,Cancelled,Cash on Delivery
+ORD0199,1/16/2025,CUS122,Faisalabad,Wallet,Accessories,3,1700,0,Completed,Card
+ORD0200,10/8/2025,CUS148,Islamabad,Coffee Mug,Home,2,850,10,Completed,Cash on Delivery
+ORD0201,6/30/2025,CUS117,Islamabad,Notebook,Stationery,2,350,0,Completed,
+ORD0202,1/6/2025,CUS019,Karachi,Mouse, Electronics ,4,1800,0,Completed,Card
+ORD0203,6/4/2025,CUS017,Islamabad,Coffee Mug,Home,5,850,0,Completed,Bank Transfer
+ORD0204,5/15/2025,CUS133,Faisalabad,Mouse,Electronics,2,1800,0,Completed,Bank Transfer
+ORD0205,2/23/2025,CUS107,Faisalabad,Keyboard,Electronics,2,3200,10,Cancelled,Card
+ORD0206,3/5/2025,CUS111,Peshawar,Notebook,Stationery,1,350,0,Completed,Bank Transfer
+ORD0207,5/21/2025,CUS094,Islamabad,Keyboard,Electronics,2,3200,0,Pending,Card
+ORD0208,6/17/2025,CUS045,Islamabad,Water Bottle,Home,5,1200,10,Completed,Card
+ORD0209,3/29/2025,CUS130,Quetta,Planner,Stationery,5,900,15,Completed,Card
+ORD0210,11/26/2025,CUS004,Lahore,Keyboard,Electronics,2,3200,5,Completed,Bank Transfer
+ORD0211,10/11/2025,CUS137,Lahore,Headphones,Electronics,2,4500,15,Completed,Bank Transfer
+ORD0212,4/2/2025,CUS043,Lahore,Power Bank,Electronics,5,5200,0,Completed,Card
+ORD0213,8/30/2025,CUS135,Faisalabad,Power Bank,Electronics,1,5200,15,Completed,Card
+ORD0214,6/18/2025,CUS040,Islamabad,Wallet,Accessories,3,1700,5,Completed,Cash on Delivery
+ORD0215,12/24/2025,CUS136, faisalabad ,Coffee Mug,Home,1,850,10,Completed,Cash on Delivery
+ORD0216,4/9/2025,CUS097,Karachi,Coffee Mug,Home,5,850,5,Completed,Cash on Delivery
+ORD0217,2/8/2025,CUS118,Peshawar,Mouse,Electronics,2,1800,0,Cancelled,Bank Transfer
+ORD0218,12/21/2025,CUS148,Faisalabad,Coffee Mug,Home,2,850,15,Completed,Card
+ORD0219,12/24/2025,CUS018,Islamabad,Desk Lamp,Home,1,2800,0,Completed,Bank Transfer
+ORD0220,7/22/2025,CUS063,Karachi,Desk Lamp,Home,3,2800,5,Cancelled,Card
+ORD0221,12/20/2025,CUS114,Faisalabad,Water Bottle,Home,4,1200,15,Completed,Cash on Delivery
+ORD0222,1/15/2025,CUS132,Lahore,Notebook,Stationery,5,350,5,Completed,Card
+ORD0223,4/11/2025,CUS119,Faisalabad,Coffee Mug,Home,2,850,5,Completed,Bank Transfer
+ORD0224,10/7/2025,CUS091,Islamabad,Backpack,Accessories,5,3800,10,Completed,Bank Transfer
+ORD0225,6/21/2025,CUS095,Islamabad,Notebook,Stationery,2,350,0,Completed,Card
+ORD0226,11/9/2025,CUS043,Peshawar,Notebook,Stationery,3,350,5,Completed,Cash on Delivery
+ORD0227,4/6/2025,CUS100,Lahore,Water Bottle,Home,3,1200,15,Completed,Bank Transfer
+ORD0228,9/11/2025,CUS120,Islamabad,Mouse,Electronics,4,1800,0,Completed,Card
+ORD0229,8/2/2025,CUS101,Islamabad,Headphones,Electronics,5,4500,15,Completed,Cash on Delivery
+ORD0230,4/17/2025,CUS026,Karachi,Notebook,Stationery,5,350,0,Completed,Card
+ORD0231,11/14/2025,CUS047,Lahore,Coffee Mug,Home,5,850,5,Completed,Cash on Delivery
+ORD0232,9/9/2025,CUS020,Peshawar,Power Bank,Electronics,2,5200,5,Completed,Cash on Delivery
+ORD0233,6/20/2025,CUS106,Islamabad,Wallet,Accessories,2,1700,10,Completed,Bank Transfer
+ORD0234,9/23/2025,CUS002,Islamabad,Pen Set,Stationery,2,500,5,Completed,Bank Transfer
+ORD0235,12/24/2025,CUS115,,Water Bottle,Home,2,1200,15,Cancelled,Cash on Delivery
+ORD0236,3/16/2025,CUS104,Lahore,Notebook,Stationery,1,350,0,Cancelled,Bank Transfer
+ORD0237,3/11/2025,CUS069,Lahore,Coffee Mug,Home,5,850,5,Completed,Cash on Delivery
+ORD0238,2/19/2025,CUS064,Quetta,Power Bank,Electronics,3,5200,0,Completed,Cash on Delivery
+ORD0239,10/23/2025,CUS087,Peshawar,Pen Set,Stationery,3,500,0,Completed,Card
+ORD0240,10/23/2025,CUS044,Faisalabad,Mouse,Electronics,2,1800,5,Completed,Cash on Delivery
+ORD0241,7/18/2025,CUS062,Islamabad,Desk Lamp,Home,1,2800,0,Completed,Card
+ORD0242,5/27/2025,CUS115,Lahore,Headphones,Electronics,4,4500,5,Completed,Bank Transfer
+ORD0243,6/15/2025,CUS104,Karachi,Backpack,Accessories,1,3800,0,Completed,Card
+ORD0244,9/11/2025,CUS150,Quetta,Backpack,Accessories,4,3800,15,Cancelled,Card
+ORD0245,12/27/2025,CUS014,Quetta,Power Bank,Electronics,2,5200,5,Completed,Bank Transfer
+ORD0246,9/7/2025,CUS026,Islamabad,Desk Lamp,Home,3,2800,0,Completed,Bank Transfer
+ORD0247,7/8/2025,CUS057,Quetta,Power Bank,Electronics,3,5200,0,Completed,Card
+ORD0248,8/10/2025,CUS032,Peshawar,Planner,Stationery,1,900,0,Completed,Bank Transfer
+ORD0249,2/26/2025,CUS049,Islamabad,Backpack,Accessories,5,3800,5,Completed,Bank Transfer
+ORD0250,11/4/2025,CUS072,Islamabad,Power Bank,Electronics,5,5200,15,Completed,Bank Transfer
+ORD0251,4/3/2025,CUS117,Karachi,Keyboard,Electronics,2,3200,10,Completed,Bank Transfer
+ORD0252,9/1/2025,CUS135,Islamabad,Power Bank,Electronics,5,5200,0,Completed,Bank Transfer
+ORD0253,1/24/2025,CUS029,Quetta,Backpack,Accessories,2,3800,0,Completed,Cash on Delivery
+ORD0254,8/25/2025,CUS132,Faisalabad,Power Bank,Electronics,4,5200,0,Completed,Card
+ORD0255,10/16/2025,CUS147,Peshawar,Headphones,Electronics,3,4500,0,Completed,Card
+ORD0256,4/23/2025,CUS032,Peshawar,Pen Set,Stationery,3,500,5,Cancelled,Card
+ORD0257,12/14/2025,CUS048,Peshawar,Headphones,Electronics,1,4500,5,Completed,Bank Transfer
+ORD0258,4/19/2025,CUS120,Quetta,Power Bank,Electronics,1,5200,0,Completed,Cash on Delivery
+ORD0259,2/11/2025,CUS025,Quetta,Power Bank,Electronics,5,5200,0,Completed,Card
+ORD0260,1/22/2025,CUS031,Lahore,Coffee Mug,Home,1,850,15,Completed,Card
+ORD0261,7/28/2025,CUS115,Karachi,Planner,Stationery,4,900,5,Completed,Card
+ORD0262,1/27/2025,CUS113,Peshawar,Planner,Stationery,5,900,5,Completed,Bank Transfer
+ORD0263,4/7/2025,CUS032,Islamabad,Power Bank,Electronics,1,5200,5,Completed,Cash on Delivery
+ORD0264,4/16/2025,CUS035,Faisalabad,Keyboard,Electronics,4,3200,15,Completed,Cash on Delivery
+ORD0265,2/18/2025,CUS143,Peshawar,Planner,Stationery,3,900,0,Completed,Card
+ORD0266,3/24/2025,CUS118,Islamabad,Water Bottle,Home,4,1200,0,Completed,Card
+ORD0267,8/10/2025,CUS073,Quetta,Wallet,Accessories,1,1700,15,Completed,Bank Transfer
+ORD0268,8/7/2025,CUS030,Quetta,Planner,Stationery,4,900,10,Completed,Bank Transfer
+ORD0269,8/31/2025,CUS050,Karachi,Headphones,Electronics,3,4500,0,Completed,Cash on Delivery
+ORD0270,5/5/2025,CUS068,Islamabad,Mouse,Electronics,2,1800,0,Completed,Bank Transfer
+ORD0271,5/29/2025,CUS074,Quetta,Backpack,Accessories,4,3800,10,Completed,Cash on Delivery
+ORD0272,9/8/2025,CUS054,Faisalabad,Coffee Mug,Home,3,850,0,Completed,Bank Transfer
+ORD0273,12/1/2025,CUS131,Islamabad,Pen Set,Stationery,2,500,15,Completed,Card
+ORD0274,5/11/2025,CUS050,Peshawar,Planner,Stationery,5,900,10,Completed,Bank Transfer
+ORD0275,10/29/2025,CUS033,Karachi,Coffee Mug,Home,5,850,5,Cancelled,Cash on Delivery
+ORD0276,6/26/2025,CUS143, karachi ,Desk Lamp,Home,4,2800,0,Completed,Card
+ORD0277,6/10/2025,CUS022,Karachi,Pen Set,Stationery,2,500,0,Completed,Cash on Delivery
+ORD0278,4/22/2025,CUS073,Peshawar,Power Bank,Electronics,4,5200,10,Completed,Card
+ORD0279,6/18/2025,CUS041,Quetta,Notebook,Stationery,2,350,10,Completed,Card
+ORD0280,2/21/2025,CUS084,Peshawar,Mouse,Electronics,1,1800,0,Completed,Bank Transfer
+ORD0281,7/23/2025,CUS150,Faisalabad,Planner, Stationery ,5,900,0,Completed,Card
+ORD0282,1/26/2025,CUS136,Karachi,Keyboard,Electronics,2,3200,0,Cancelled,Bank Transfer
+ORD0283,3/13/2025,CUS084,Quetta,Coffee Mug,Home,4,850,0,Completed,Card
+ORD0284,2/11/2025,CUS013,Faisalabad,Notebook,Stationery,5,350,15,Completed,Bank Transfer
+ORD0285,1/29/2025,CUS099,Faisalabad,Planner,Stationery,1,900,5,Completed,Card
+ORD0286,11/3/2025,CUS104,Faisalabad,Water Bottle,Home,5,1200,15,Completed,Card
+ORD0287,6/12/2025,CUS115,Quetta,Wallet,Accessories,3,1700,10,Completed,Card
+ORD0288,6/16/2025,CUS096,Karachi,Headphones,Electronics,3,4500,0,Completed,Cash on Delivery
+ORD0289,4/28/2025,CUS085,Lahore,Keyboard,Electronics,3,3200,0,Completed,Card
+ORD0290,5/18/2025,CUS049,Quetta,Pen Set,Stationery,3,500,0,Completed,
+ORD0291,11/26/2025,CUS114,Faisalabad,Backpack,Accessories,4,3800,0,Completed,Bank Transfer
+ORD0292,3/19/2025,CUS002,Lahore,Water Bottle,Home,3,1200,0,Completed,Card
+ORD0293,1/30/2025,CUS090,Lahore,Planner,Stationery,2,900,5,Completed,Card
+ORD0294,8/23/2025,CUS024,Lahore,Backpack,Accessories,5,3800,0,Completed,Cash on Delivery
+ORD0295,1/30/2025,CUS134,Lahore,Keyboard,Electronics,3,3200,0,Cancelled,Card
+ORD0296,1/27/2025,CUS116,Faisalabad,Headphones,Electronics,5,4500,0,Completed,Cash on Delivery
+ORD0297,1/16/2025,CUS077,Quetta,Desk Lamp,Home,2,2800,0,Completed,Card
+ORD0298,12/7/2025,CUS128,Islamabad,Pen Set,Stationery,2,500,0,Completed,Cash on Delivery
+ORD0299,9/20/2025,CUS049,Karachi,Desk Lamp,Home,5,2800,5,Completed,Card
+ORD0300,10/21/2025,CUS002,Faisalabad,Headphones,Electronics,1,4500,0,Completed,Cash on Delivery
+ORD0301,2/6/2025,CUS094,Quetta,Wallet,Accessories,3,1700,15,Completed,Bank Transfer
+ORD0302,4/15/2025,CUS085,Karachi,Water Bottle,Home,3,1200,10,Completed,Cash on Delivery
+ORD0303,11/26/2025,CUS107,Karachi,Keyboard,Electronics,3,3200,5,Completed,Bank Transfer
+ORD0304,4/17/2025,CUS075,Karachi,Power Bank,Electronics,4,5200,0,Cancelled,Card
+ORD0305,1/30/2025,CUS137,Quetta,Pen Set,Stationery,1,500,5,Completed,Cash on Delivery
+ORD0306,7/28/2025,CUS005,Islamabad,Wallet,Accessories,4,1700,10,Pending,Cash on Delivery
+ORD0307,9/26/2025,CUS082,Karachi,Mouse,Electronics,5,1800,0,Completed,Cash on Delivery
+ORD0308,10/8/2025,CUS086,,Backpack,Accessories,4,3800,10,Completed,Bank Transfer
+ORD0309,2/24/2025,CUS075,Faisalabad,Coffee Mug,Home,1,850,0,Pending,Bank Transfer
+ORD0310,5/6/2025,CUS094,Lahore,Mouse,Electronics,5,1800,10,Completed,Cash on Delivery
+ORD0311,7/22/2025,CUS095,Islamabad,Planner,Stationery,5,900,15,Cancelled,Cash on Delivery
+ORD0312,5/29/2025,CUS135,Quetta,Keyboard,Electronics,4,3200,15,Completed,Card
+ORD0313,6/9/2025,CUS040,Islamabad,Mouse,Electronics,4,1800,0,Cancelled,Bank Transfer
+ORD0314,3/3/2025,CUS142,Karachi,Planner,Stationery,3,900,5,Completed,Cash on Delivery
+ORD0315,4/10/2025,CUS072,Karachi,Headphones,Electronics,1,4500,5,Completed,Bank Transfer
+ORD0316,5/10/2025,CUS085,Karachi,Coffee Mug,Home,5,850,15,Completed,Bank Transfer
+ORD0317,3/31/2025,CUS022,Lahore,Coffee Mug,Home,2,850,5,Completed,Card
+ORD0318,4/16/2025,CUS148,Faisalabad,Keyboard,Electronics,4,3200,5,Completed,Cash on Delivery
+ORD0319,10/20/2025,CUS072,Lahore,Desk Lamp,Home,1,2800,5,Completed,Card
+ORD0320,11/24/2025,CUS133,Lahore,Notebook,Stationery,1,350,10,Completed,Card
+ORD0321,6/25/2025,CUS095,Islamabad,Keyboard,Electronics,4,3200,5,Completed,Card
+ORD0322,12/6/2025,CUS034,Peshawar,Desk Lamp,Home,5,2800,0,Cancelled,Bank Transfer
+ORD0323,9/16/2025,CUS029,Peshawar,Backpack,Accessories,5,3800,5,Cancelled,Card
+ORD0324,12/31/2025,CUS017,Peshawar,Backpack,Accessories,4,3800,10,Pending,Bank Transfer
+ORD0325,12/2/2025,CUS079,Lahore,Desk Lamp,Home,3,2800,5,Completed,Cash on Delivery
+ORD0326,2/14/2025,CUS056,Peshawar,Water Bottle,Home,5,1200,15,Completed,Cash on Delivery
+ORD0327,10/29/2025,CUS039,Karachi,Headphones,Electronics,1,4500,5,Completed,Card
+ORD0328,8/24/2025,CUS118,Faisalabad,Pen Set,Stationery,2,500,0,Completed,Cash on Delivery
+ORD0329,3/15/2025,CUS016,Quetta,Power Bank,Electronics,1,5200,0,Completed,Cash on Delivery
+ORD0330,7/21/2025,CUS116,Faisalabad,Water Bottle,Home,1,1200,0,Completed,Cash on Delivery
+ORD0331,7/27/2025,CUS146,Lahore,Wallet,Accessories,2,1700,10,Completed,Cash on Delivery
+ORD0332,2/7/2025,CUS076,Quetta,Mouse,Electronics,3,1800,15,Completed,Card
+ORD0333,7/30/2025,CUS103,Lahore,Keyboard,Electronics,2,3200,5,Completed,Bank Transfer
+ORD0334,9/1/2025,CUS004,Islamabad,Notebook,Stationery,4,350,15,Cancelled,Bank Transfer
+ORD0335,12/1/2025,CUS084,Peshawar,Desk Lamp,Home,5,2800,10,Completed,Cash on Delivery
+ORD0336,11/5/2025,CUS117,Islamabad,Pen Set,Stationery,3,500,15,Completed,Card
+ORD0337,3/18/2025,CUS005, lahore ,Power Bank,Electronics,2,5200,0,Completed,Cash on Delivery
+ORD0338,8/5/2025,CUS045,Karachi,Mouse,Electronics,2,1800,5,Pending,Card
+ORD0339,7/24/2025,CUS134,Lahore,Wallet,Accessories,5,1700,0,Completed,Cash on Delivery
+ORD0340,11/4/2025,CUS053,Peshawar,Wallet,Accessories,4,1700,15,Completed,Bank Transfer
+ORD0341,5/4/2025,CUS023,Faisalabad,Power Bank,Electronics,1,5200,0,Completed,Cash on Delivery
+ORD0342,8/11/2025,CUS024,Faisalabad,Planner,Stationery,4,900,0,Completed,Cash on Delivery
+ORD0343,3/4/2025,CUS043,Karachi,Notebook,Stationery,1,350,0,Completed,Cash on Delivery
+ORD0344,8/21/2025,CUS082,Karachi,Notebook,Stationery,2,350,0,Completed,Card
+ORD0345,4/2/2025,CUS134,Faisalabad,Water Bottle,Home,2,1200,0,Cancelled,Cash on Delivery
+ORD0346,4/18/2025,CUS129,Lahore,Keyboard,Electronics,3,3200,5,Completed,Card
+ORD0347,12/3/2025,CUS082,Lahore,Pen Set,Stationery,3,500,0,Completed,Bank Transfer
+ORD0348,5/16/2025,CUS122,Faisalabad,Planner,Stationery,3,900,0,Completed,Bank Transfer
+ORD0349,5/12/2025,CUS141,Karachi,Coffee Mug,Home,4,850,10,Completed,Bank Transfer
+ORD0350,5/11/2025,CUS094,Faisalabad,Mouse,Electronics,3,1800,10,Completed,Bank Transfer
+ORD0351,6/2/2025,CUS112,Faisalabad,Desk Lamp,Home,5,2800,0,Completed,Cash on Delivery
+ORD0352,7/30/2025,CUS130,Faisalabad,Mouse,Electronics,5,1800,0,Cancelled,Bank Transfer
+ORD0353,8/31/2025,CUS043,Peshawar,Planner,Stationery,5,900,0,Completed,Cash on Delivery
+ORD0354,4/28/2025,CUS036,Faisalabad,Backpack,Accessories,3,3800,0,Completed,Cash on Delivery
+ORD0355,7/21/2025,CUS017,Faisalabad,Headphones,Electronics,2,4500,0,Completed,Bank Transfer
+ORD0356,1/5/2025,CUS146,Faisalabad,Desk Lamp,Home,1,2800,15,Completed,Bank Transfer
+ORD0357,3/26/2025,CUS077,Karachi,Notebook,Stationery,1,350,10,Completed,Bank Transfer
+ORD0358,3/26/2025,CUS031,Quetta,Desk Lamp,Home,4,2800,0,Completed,Bank Transfer
+ORD0359,3/12/2025,CUS029,Karachi,Wallet,Accessories,2,1700,0,Cancelled,Card
+ORD0360,8/29/2025,CUS080,Quetta,Planner, Stationery ,5,900,0,Completed,Cash on Delivery
+ORD0361,3/2/2025,CUS146,Lahore,Backpack,Accessories,1,3800,10,Completed,Bank Transfer
+ORD0362,5/13/2025,CUS134,Peshawar,Mouse,Electronics,1,1800,15,Completed,Card
+ORD0363,11/25/2025,CUS142,Quetta,Desk Lamp,Home,3,2800,15,Completed,Bank Transfer
+ORD0364,11/2/2025,CUS125,Peshawar,Power Bank,Electronics,3,5200,0,Completed,Card
+ORD0365,11/19/2025,CUS064,Karachi,Headphones,Electronics,3,4500,0,Completed,Cash on Delivery
+ORD0366,5/7/2025,CUS057,Quetta,Mouse,Electronics,2,1800,0,Completed,Cash on Delivery
+ORD0367,9/30/2025,CUS032,Quetta,Wallet,Accessories,1,1700,0,Completed,Cash on Delivery
+ORD0368,9/10/2025,CUS071,Lahore,Pen Set,Stationery,3,500,0,Completed,Cash on Delivery
+ORD0369,4/28/2025,CUS047,Quetta,Coffee Mug,Home,5,850,0,Completed,Bank Transfer
+ORD0370,2/20/2025,CUS027,Islamabad,Notebook,Stationery,3,350,15,Completed,Card
+ORD0371,12/19/2025,CUS073,Peshawar,Backpack,Accessories,3,3800,0,Completed,Card
+ORD0372,4/17/2025,CUS064,Peshawar,Wallet,Accessories,2,1700,0,Completed,Card
+ORD0373,10/19/2025,CUS124,Peshawar,Headphones,Electronics,1,4500,15,Completed,Cash on Delivery
+ORD0374,9/30/2025,CUS121,Islamabad,Notebook,Stationery,1,350,0,Cancelled,Card
+ORD0375,4/21/2025,CUS056,Lahore,Coffee Mug,Home,1,850,0,Cancelled,Cash on Delivery
+ORD0376,5/23/2025,CUS036,Islamabad,Planner,Stationery,3,900,10,Completed,Bank Transfer
+ORD0377,11/15/2025,CUS023,Islamabad,Power Bank,Electronics,1,5200,15,Completed,Cash on Delivery
+ORD0378,3/12/2025,CUS106,Lahore,Backpack,Accessories,5,3800,10,Completed,Card
+ORD0379,3/25/2025,CUS027,Karachi,Water Bottle,Home,5,1200,0,Completed,
+ORD0380,4/30/2025,CUS146,Peshawar,Power Bank,Electronics,5,5200,0,Completed,Bank Transfer
+ORD0381,4/18/2025,CUS056,,Notebook,Stationery,5,350,0,Completed,Bank Transfer
+ORD0382,6/18/2025,CUS002,Peshawar,Pen Set,Stationery,2,500,0,Completed,Bank Transfer
+ORD0383,8/5/2025,CUS139,Peshawar,Coffee Mug,Home,5,850,10,Completed,Card
+ORD0384,9/11/2025,CUS080,Peshawar,Coffee Mug,Home,2,850,10,Completed,Bank Transfer
+ORD0385,12/19/2025,CUS019,Islamabad,Water Bottle,Home,4,1200,5,Completed,Card
+ORD0386,11/24/2025,CUS071,Faisalabad,Headphones,Electronics,4,4500,0,Completed,Cash on Delivery
+ORD0387,1/31/2025,CUS064,Peshawar,Wallet,Accessories,5,1700,0,Completed,Bank Transfer
+ORD0388,5/22/2025,CUS040,Islamabad,Keyboard,Electronics,2,3200,10,Completed,Cash on Delivery
+ORD0389,4/6/2025,CUS098,Lahore,Desk Lamp,Home,3,2800,0,Completed,Bank Transfer
+ORD0390,2/22/2025,CUS057,Islamabad,Backpack,Accessories,2,3800,15,Completed,Cash on Delivery
+ORD0391,12/24/2025,CUS006,Karachi,Keyboard,Electronics,5,3200,0,Cancelled,Bank Transfer
+ORD0392,11/20/2025,CUS107,Quetta,Coffee Mug,Home,2,850,0,Completed,Cash on Delivery
+ORD0393,11/27/2025,CUS013,Quetta,Mouse,Electronics,4,1800,0,Completed,Cash on Delivery
+ORD0394,12/31/2025,CUS110,Faisalabad,Wallet,Accessories,5,1700,5,Completed,Card
+ORD0395,12/18/2025,CUS124,Quetta,Power Bank,Electronics,2,5200,5,Cancelled,Bank Transfer
+ORD0396,7/18/2025,CUS067,Peshawar,Pen Set,Stationery,3,500,15,Completed,Card
+ORD0397,7/5/2025,CUS092,Peshawar,Planner,Stationery,3,900,10,Completed,Bank Transfer
+ORD0398,7/22/2025,CUS083, quetta ,Power Bank,Electronics,5,5200,5,Completed,Cash on Delivery
+ORD0399,12/18/2025,CUS069,Islamabad,Water Bottle,Home,5,1200,15,Cancelled,Cash on Delivery
+ORD0400,3/9/2025,CUS064,Lahore,Pen Set,Stationery,2,500,0,Completed,Bank Transfer
+ORD0401,1/26/2025,CUS117,Islamabad,Notebook,Stationery,2,350,0,Completed,Cash on Delivery
+ORD0402,8/10/2025,CUS082,Peshawar,Pen Set,Stationery,2,500,5,Completed,Card
+ORD0403,7/22/2025,CUS037,Lahore,Planner,Stationery,3,900,10,Cancelled,Cash on Delivery
+ORD0404,7/26/2025,CUS006,Faisalabad,Headphones,Electronics,3,4500,10,Pending,Bank Transfer
+ORD0405,12/17/2025,CUS089,Peshawar,Notebook,Stationery,4,350,0,Completed,Cash on Delivery
+ORD0406,2/9/2025,CUS043,Lahore,Mouse,Electronics,5,1800,5,Completed,Cash on Delivery
+ORD0407,7/31/2025,CUS044,Quetta,Power Bank,Electronics,5,5200,15,Completed,Card
+ORD0408,8/26/2025,CUS080,Peshawar,Keyboard,Electronics,5,3200,15,Completed,Bank Transfer
+ORD0409,3/5/2025,CUS056,Faisalabad,Wallet,Accessories,4,1700,0,Completed,Card
+ORD0410,2/4/2025,CUS109,Quetta,Headphones,Electronics,5,4500,10,Completed,Bank Transfer
+ORD0411,1/21/2025,CUS097,Peshawar,Desk Lamp,Home,3,2800,0,Pending,Cash on Delivery
+ORD0412,2/24/2025,CUS148,Islamabad,Keyboard,Electronics,4,3200,5,Completed,Cash on Delivery
+ORD0413,10/17/2025,CUS023,Karachi,Desk Lamp,Home,5,2800,0,Cancelled,Card
+ORD0414,7/22/2025,CUS039,Peshawar,Backpack,Accessories,1,3800,5,Completed,Cash on Delivery
+ORD0415,9/26/2025,CUS080,Karachi,Pen Set,Stationery,5,500,0,Completed,Cash on Delivery
+ORD0416,12/23/2025,CUS108,Peshawar,Headphones,Electronics,1,4500,0,Completed,Bank Transfer
+ORD0417,4/15/2025,CUS037,Lahore,Pen Set,Stationery,3,500,0,Completed,Card
+ORD0418,10/16/2025,CUS090,Islamabad,Mouse,Electronics,3,1800,0,Completed,Card
+ORD0419,2/26/2025,CUS011,Karachi,Water Bottle,Home,3,1200,5,Completed,Cash on Delivery
+ORD0420,9/22/2025,CUS118,Islamabad,Mouse,Electronics,1,1800,0,Completed,Bank Transfer
+ORD0421,10/8/2025,CUS013,Islamabad,Power Bank,Electronics,3,5200,15,Completed,Cash on Delivery
+ORD0422,2/8/2025,CUS090,Lahore,Desk Lamp,Home,2,2800,10,Completed,Cash on Delivery
+ORD0423,10/5/2025,CUS007,Islamabad,Headphones,Electronics,3,4500,10,Completed,Cash on Delivery
+ORD0424,12/13/2025,CUS125,Islamabad,Headphones,Electronics,3,4500,15,Completed,Cash on Delivery
+ORD0425,12/9/2025,CUS036,Lahore,Coffee Mug,Home,4,850,0,Completed,Cash on Delivery
+ORD0426,4/17/2025,CUS020,Peshawar,Coffee Mug,Home,4,850,0,Completed,Cash on Delivery
+ORD0427,1/26/2025,CUS087,Peshawar,Water Bottle,Home,3,1200,5,Completed,Bank Transfer
+ORD0428,9/8/2025,CUS064,Peshawar,Keyboard,Electronics,4,3200,0,Completed,Bank Transfer
+ORD0429,11/30/2025,CUS129,Islamabad,Mouse,Electronics,3,1800,0,Completed,Bank Transfer
+ORD0430,10/24/2025,CUS135,Karachi,Keyboard,Electronics,1,3200,15,Pending,Bank Transfer
+ORD0431,10/7/2025,CUS010,Islamabad,Headphones,Electronics,1,4500,10,Cancelled,Bank Transfer
+ORD0432,4/28/2025,CUS091,Lahore,Mouse,Electronics,4,1800,10,Completed,Bank Transfer
+ORD0433,11/21/2025,CUS045,Islamabad,Keyboard,Electronics,1,3200,0,Completed,Card
+ORD0434,4/19/2025,CUS099,Quetta,Backpack,Accessories,1,3800,10,Completed,Bank Transfer
+ORD0435,10/9/2025,CUS125,Peshawar,Water Bottle,Home,4,1200,5,Cancelled,Cash on Delivery
+ORD0436,4/5/2025,CUS023,Quetta,Keyboard,Electronics,5,3200,10,Completed,Card
+ORD0437,5/19/2025,CUS040,Quetta,Planner,Stationery,5,900,5,Completed,Card
+ORD0438,12/21/2025,CUS055,Islamabad,Mouse,Electronics,5,1800,0,Completed,Cash on Delivery
+ORD0439,11/9/2025,CUS047,Faisalabad,Water Bottle, Home ,4,1200,15,Completed,Card
+ORD0440,2/27/2025,CUS097,Faisalabad,Notebook,Stationery,3,350,0,Completed,Cash on Delivery
+ORD0441,4/30/2025,CUS049,Quetta,Power Bank,Electronics,5,5200,5,Cancelled,Card
+ORD0442,11/29/2025,CUS117,Quetta,Headphones,Electronics,4,4500,0,Completed,Cash on Delivery
+ORD0443,1/5/2025,CUS061,Quetta,Notebook,Stationery,3,350,15,Completed,Cash on Delivery
+ORD0444,10/26/2025,CUS032,Peshawar,Keyboard,Electronics,5,3200,0,Completed,Bank Transfer
+ORD0445,2/21/2025,CUS064,Peshawar,Pen Set,Stationery,4,500,10,Completed,Cash on Delivery
+ORD0446,11/17/2025,CUS036,Faisalabad,Backpack,Accessories,4,3800,10,Cancelled,Card
+ORD0447,3/13/2025,CUS076,Islamabad,Wallet,Accessories,2,1700,0,Completed,Card
+ORD0448,12/19/2025,CUS110,Lahore,Backpack,Accessories,2,3800,0,Completed,Cash on Delivery
+ORD0449,9/19/2025,CUS120,Faisalabad,Headphones,Electronics,3,4500,0,Completed,Bank Transfer
+ORD0450,6/13/2025,CUS147,Quetta,Coffee Mug,Home,5,850,5,Completed,Card
+ORD0451,4/5/2025,CUS009,Lahore,Power Bank,Electronics,4,5200,0,Pending,Card
+ORD0452,9/29/2025,CUS068,Quetta,Backpack,Accessories,1,3800,5,Cancelled,Cash on Delivery
+ORD0453,11/22/2025,CUS141,Karachi,Wallet,Accessories,3,1700,10,Completed,Cash on Delivery
+ORD0454,8/13/2025,CUS081,,Desk Lamp,Home,4,2800,15,Completed,Bank Transfer
+ORD0455,3/10/2025,CUS073,Faisalabad,Power Bank,Electronics,2,5200,0,Completed,Bank Transfer
+ORD0456,9/17/2025,CUS050,Karachi,Notebook,Stationery,2,350,0,Completed,Cash on Delivery
+ORD0457,6/28/2025,CUS016,Lahore,Mouse,Electronics,5,1800,0,Completed,Bank Transfer
+ORD0458,9/3/2025,CUS032,Quetta,Pen Set,Stationery,2,500,0,Completed,Card
+ORD0459,2/28/2025,CUS093, faisalabad ,Desk Lamp,Home,1,2800,0,Completed,Bank Transfer
+ORD0460,9/17/2025,CUS049,Faisalabad,Keyboard,Electronics,5,3200,5,Completed,Bank Transfer
+ORD0461,4/11/2025,CUS144,Karachi,Desk Lamp,Home,4,2800,15,Completed,Bank Transfer
+ORD0462,9/16/2025,CUS073,Faisalabad,Notebook,Stationery,3,350,10,Completed,Bank Transfer
+ORD0463,9/30/2025,CUS105,Islamabad,Wallet,Accessories,4,1700,15,Cancelled,Card
+ORD0464,6/14/2025,CUS113,Faisalabad,Coffee Mug,Home,5,850,0,Completed,Card
+ORD0465,6/29/2025,CUS063,Peshawar,Power Bank,Electronics,2,5200,0,Completed,Bank Transfer
+ORD0466,2/24/2025,CUS011,Islamabad,Water Bottle,Home,4,1200,15,Completed,Bank Transfer
+ORD0467,3/7/2025,CUS035,Karachi,Power Bank,Electronics,1,5200,10,Cancelled,Bank Transfer
+ORD0468,11/4/2025,CUS096,Peshawar,Keyboard,Electronics,4,3200,0,Completed,
+ORD0469,12/30/2025,CUS045,Lahore,Planner,Stationery,3,900,0,Completed,Cash on Delivery
+ORD0470,4/17/2025,CUS075,Peshawar,Pen Set,Stationery,4,500,5,Completed,Cash on Delivery
+ORD0471,5/4/2025,CUS043,Faisalabad,Power Bank,Electronics,3,5200,15,Completed,Card
+ORD0472,4/25/2025,CUS124,Quetta,Water Bottle,Home,1,1200,0,Completed,Bank Transfer
+ORD0473,8/30/2025,CUS090,Islamabad,Keyboard,Electronics,1,3200,5,Completed,Cash on Delivery
+ORD0474,10/29/2025,CUS135,Faisalabad,Water Bottle,Home,5,1200,0,Completed,Cash on Delivery
+ORD0475,4/28/2025,CUS026,Karachi,Headphones,Electronics,3,4500,0,Completed,Card
+ORD0476,8/30/2025,CUS116,Faisalabad,Coffee Mug,Home,4,850,5,Completed,Cash on Delivery
+ORD0477,1/27/2025,CUS079,Peshawar,Desk Lamp,Home,3,2800,0,Completed,Cash on Delivery
+ORD0478,10/24/2025,CUS149,Lahore,Wallet,Accessories,2,1700,15,Completed,Bank Transfer
+ORD0479,9/22/2025,CUS030,Peshawar,Headphones,Electronics,4,4500,10,Completed,Cash on Delivery
+ORD0480,9/22/2025,CUS037,Karachi,Desk Lamp,Home,5,2800,0,Completed,Card
+ORD0481,10/27/2025,CUS065,Faisalabad,Power Bank,Electronics,2,5200,15,Completed,Bank Transfer
+ORD0482,9/10/2025,CUS011,Faisalabad,Power Bank,Electronics,2,5200,0,Cancelled,Card
+ORD0483,11/11/2025,CUS101,Faisalabad,Planner,Stationery,3,900,0,Cancelled,Cash on Delivery
+ORD0484,11/29/2025,CUS111,Quetta,Notebook,Stationery,4,350,10,Completed,Card
+ORD0485,10/21/2025,CUS030,Peshawar,Water Bottle,Home,4,1200,10,Completed,Bank Transfer
+ORD0486,6/22/2025,CUS054,Islamabad,Notebook,Stationery,2,350,0,Cancelled,Bank Transfer
+ORD0487,11/21/2025,CUS027,Quetta,Mouse,Electronics,5,1800,10,Cancelled,Card
+ORD0488,6/11/2025,CUS104,Karachi,Coffee Mug,Home,1,850,0,Completed,Cash on Delivery
+ORD0489,12/11/2025,CUS145,Faisalabad,Pen Set,Stationery,5,500,0,Cancelled,Cash on Delivery
+ORD0490,10/31/2025,CUS118,Lahore,Notebook,Stationery,5,350,15,Completed,Cash on Delivery
+ORD0491,7/27/2025,CUS041,Lahore,Planner,Stationery,3,900,0,Completed,Card
+ORD0492,9/23/2025,CUS053,Karachi,Pen Set,Stationery,2,500,0,Completed,Cash on Delivery
+ORD0493,3/10/2025,CUS120,Faisalabad,Keyboard,Electronics,3,3200,0,Completed,Cash on Delivery
+ORD0494,9/21/2025,CUS046,Karachi,Power Bank,Electronics,1,5200,0,Completed,Bank Transfer
+ORD0495,6/14/2025,CUS118,Peshawar,Coffee Mug,Home,3,850,0,Completed,Card
+ORD0496,3/30/2025,CUS019,Islamabad,Power Bank,Electronics,3,5200,0,Completed,Card
+ORD0497,6/30/2025,CUS145,Quetta,Notebook,Stationery,3,350,0,Completed,Card
+ORD0498,1/1/2025,CUS108,Peshawar,Notebook,Stationery,2,350,15,Completed,Cash on Delivery
+ORD0499,6/16/2025,CUS017,Faisalabad,Headphones,Electronics,1,4500,15,Completed,Cash on Delivery
+ORD0500,12/8/2025,CUS130,Quetta,Power Bank,Electronics,3,5200,10,Completed,Card
+ORD0501,10/15/2025,CUS106,Quetta,Headphones,Electronics,2,4500,10,Completed,Cash on Delivery
+ORD0502,12/19/2025,CUS064,Faisalabad,Mouse,Electronics,4,1800,15,Completed,Bank Transfer
+ORD0503,7/15/2025,CUS107,Karachi,Headphones,Electronics,1,4500,0,Completed,Card
+ORD0504,1/4/2025,CUS067,Faisalabad,Power Bank,Electronics,3,5200,0,Completed,Cash on Delivery
+ORD0505,10/16/2025,CUS012,Peshawar,Notebook,Stationery,2,350,15,Cancelled,Card
+ORD0506,11/13/2025,CUS051,Lahore,Water Bottle,Home,2,1200,10,Completed,Bank Transfer
+ORD0507,9/20/2025,CUS104,Faisalabad,Wallet,Accessories,1,1700,5,Completed,Bank Transfer
+ORD0508,9/26/2025,CUS066,Faisalabad,Coffee Mug,Home,4,850,10,Pending,Bank Transfer
+ORD0509,9/28/2025,CUS030,Lahore,Notebook,Stationery,3,350,0,Completed,Bank Transfer
+ORD0510,7/31/2025,CUS055,Islamabad,Pen Set,Stationery,3,500,0,Completed,Card
+ORD0511,3/6/2025,CUS036,Quetta,Coffee Mug,Home,5,850,10,Completed,Bank Transfer
+ORD0512,9/10/2025,CUS072,Karachi,Backpack,Accessories,4,3800,0,Cancelled,Bank Transfer
+ORD0513,3/28/2025,CUS050,Quetta,Backpack,Accessories,5,3800,15,Completed,Cash on Delivery
+ORD0514,2/3/2025,CUS074,Peshawar,Mouse,Electronics,5,1800,0,Completed,Cash on Delivery
+ORD0515,7/13/2025,CUS039,Islamabad,Notebook,Stationery,1,350,10,Completed,Card
+ORD0516,11/17/2025,CUS123,Lahore,Mouse,Electronics,3,1800,15,Completed,Cash on Delivery
+ORD0517,2/28/2025,CUS100,Peshawar,Notebook,Stationery,5,350,10,Completed,Bank Transfer
+ORD0518,2/19/2025,CUS111,Faisalabad,Mouse, Electronics ,5,1800,0,Pending,Card
+ORD0519,11/23/2025,CUS124,Karachi,Pen Set,Stationery,4,500,0,Completed,Bank Transfer
+ORD0520,9/11/2025,CUS136, islamabad ,Backpack,Accessories,4,3800,0,Completed,Cash on Delivery
+ORD0521,4/17/2025,CUS076,Karachi,Keyboard,Electronics,1,3200,0,Completed,Card
+ORD0522,9/7/2025,CUS115,Karachi,Coffee Mug,Home,1,850,0,Completed,Bank Transfer
+ORD0523,1/23/2025,CUS078,Quetta,Pen Set,Stationery,1,500,0,Pending,Card
+ORD0524,10/16/2025,CUS076,Lahore,Backpack,Accessories,2,3800,5,Completed,Card
+ORD0525,9/24/2025,CUS084,Faisalabad,Wallet,Accessories,5,1700,0,Pending,Card
+ORD0526,10/3/2025,CUS001,Quetta,Mouse,Electronics,3,1800,0,Cancelled,Bank Transfer
+ORD0527,9/9/2025,CUS087,,Coffee Mug,Home,4,850,5,Completed,Card
+ORD0528,4/6/2025,CUS057,Karachi,Water Bottle,Home,5,1200,10,Completed,Bank Transfer
+ORD0529,6/3/2025,CUS105,Islamabad,Power Bank,Electronics,2,5200,15,Completed,Bank Transfer
+ORD0530,10/19/2025,CUS094,Lahore,Planner,Stationery,4,900,0,Completed,Bank Transfer
+ORD0531,3/14/2025,CUS071,Karachi,Coffee Mug,Home,2,850,0,Cancelled,Bank Transfer
+ORD0532,7/26/2025,CUS095,Faisalabad,Wallet,Accessories,1,1700,10,Completed,Bank Transfer
+ORD0533,7/29/2025,CUS145,Peshawar,Planner,Stationery,5,900,0,Pending,Card
+ORD0534,9/27/2025,CUS132,Peshawar,Headphones,Electronics,4,4500,5,Completed,Bank Transfer
+ORD0535,1/19/2025,CUS087,Islamabad,Wallet,Accessories,5,1700,10,Cancelled,Card
+ORD0536,12/11/2025,CUS039,Quetta,Backpack,Accessories,5,3800,15,Completed,Card
+ORD0537,7/12/2025,CUS074,Islamabad,Planner,Stationery,3,900,5,Completed,Card
+ORD0538,5/11/2025,CUS103,Karachi,Planner,Stationery,1,900,0,Completed,Bank Transfer
+ORD0539,2/21/2025,CUS069,Faisalabad,Headphones,Electronics,2,4500,10,Completed,Bank Transfer
+ORD0540,12/29/2025,CUS025,Karachi,Notebook,Stationery,4,350,0,Completed,Bank Transfer
+ORD0541,2/9/2025,CUS049,Islamabad,Notebook,Stationery,5,350,0,Completed,Card
+ORD0542,9/19/2025,CUS063,Lahore,Wallet,Accessories,5,1700,0,Completed,Card
+ORD0543,10/1/2025,CUS111,Faisalabad,Planner,Stationery,1,900,0,Completed,Card
+ORD0544,1/12/2025,CUS028,Islamabad,Coffee Mug,Home,2,850,5,Completed,Cash on Delivery
+ORD0545,10/30/2025,CUS071,Lahore,Desk Lamp,Home,2,2800,0,Completed,Cash on Delivery
+ORD0546,3/1/2025,CUS060,Islamabad,Water Bottle,Home,2,1200,15,Completed,Cash on Delivery
+ORD0547,6/5/2025,CUS046,Faisalabad,Backpack,Accessories,3,3800,10,Cancelled,Bank Transfer
+ORD0548,6/30/2025,CUS107,Lahore,Coffee Mug,Home,2,850,0,Completed,Bank Transfer
+ORD0549,10/1/2025,CUS022,Islamabad,Backpack,Accessories,2,3800,15,Completed,Card
+ORD0550,12/2/2025,CUS009,Quetta,Pen Set,Stationery,2,500,15,Completed,Cash on Delivery
+ORD0551,4/4/2025,CUS027,Lahore,Desk Lamp,Home,5,2800,0,Pending,Bank Transfer
+ORD0552,1/13/2025,CUS021,Karachi,Mouse,Electronics,2,1800,0,Completed,Card
+ORD0553,4/30/2025,CUS141,Faisalabad,Headphones,Electronics,2,4500,0,Cancelled,Bank Transfer
+ORD0554,2/16/2025,CUS070,Peshawar,Pen Set,Stationery,4,500,0,Completed,Card
+ORD0555,8/22/2025,CUS085,Karachi,Mouse,Electronics,2,1800,10,Completed,Bank Transfer
+ORD0556,5/12/2025,CUS127,Islamabad,Mouse,Electronics,2,1800,10,Completed,Cash on Delivery
+ORD0557,8/12/2025,CUS048,Karachi,Planner,Stationery,4,900,10,Completed,
+ORD0558,3/4/2025,CUS026,Peshawar,Power Bank,Electronics,3,5200,0,Completed,Card
+ORD0559,2/12/2025,CUS044,Lahore,Coffee Mug,Home,4,850,15,Completed,Bank Transfer
+ORD0560,7/6/2025,CUS027,Faisalabad,Notebook,Stationery,4,350,0,Completed,Cash on Delivery
+ORD0561,5/14/2025,CUS024,Faisalabad,Pen Set,Stationery,1,500,0,Completed,Cash on Delivery
+ORD0562,1/6/2025,CUS095,Lahore,Notebook,Stationery,4,350,5,Cancelled,Cash on Delivery
+ORD0563,2/8/2025,CUS104,Islamabad,Coffee Mug,Home,2,850,15,Cancelled,Cash on Delivery
+ORD0564,7/4/2025,CUS043,Karachi,Water Bottle,Home,2,1200,0,Completed,Card
+ORD0565,7/1/2025,CUS071,Quetta,Wallet,Accessories,3,1700,0,Completed,Card
+ORD0566,10/25/2025,CUS028,Lahore,Desk Lamp,Home,2,2800,10,Completed,Card
+ORD0567,7/27/2025,CUS035,Peshawar,Headphones,Electronics,1,4500,0,Completed,Card
+ORD0568,9/14/2025,CUS110,Peshawar,Coffee Mug,Home,3,850,5,Pending,Cash on Delivery
+ORD0569,1/5/2025,CUS013,Islamabad,Notebook,Stationery,2,350,15,Pending,Card
+ORD0570,1/14/2025,CUS119,Quetta,Headphones,Electronics,4,4500,0,Completed,Card
+ORD0571,4/15/2025,CUS141,Lahore,Wallet,Accessories,1,1700,0,Cancelled,Card
+ORD0572,10/31/2025,CUS108,Quetta,Backpack,Accessories,2,3800,10,Completed,Bank Transfer
+ORD0573,3/27/2025,CUS019,Faisalabad,Headphones,Electronics,5,4500,0,Completed,Cash on Delivery
+ORD0574,10/5/2025,CUS119,Quetta,Backpack,Accessories,2,3800,0,Cancelled,Bank Transfer
+ORD0575,5/4/2025,CUS092,Faisalabad,Pen Set,Stationery,4,500,15,Completed,Card
+ORD0576,6/4/2025,CUS031,Islamabad,Water Bottle,Home,1,1200,15,Cancelled,Card
+ORD0577,12/9/2025,CUS010,Karachi,Pen Set,Stationery,4,500,0,Completed,Bank Transfer
+ORD0578,3/28/2025,CUS027,Faisalabad,Headphones,Electronics,5,4500,5,Completed,Bank Transfer
+ORD0579,1/11/2025,CUS027,Quetta,Notebook,Stationery,2,350,0,Completed,Card
+ORD0580,4/29/2025,CUS104,Lahore,Power Bank,Electronics,1,5200,5,Completed,Cash on Delivery
+ORD0581,10/19/2025,CUS002, karachi ,Keyboard,Electronics,4,3200,15,Completed,Card
+ORD0582,10/18/2025,CUS048,Peshawar,Headphones,Electronics,1,4500,0,Completed,Cash on Delivery
+ORD0583,1/2/2025,CUS113,Karachi,Notebook,Stationery,3,350,5,Completed,Cash on Delivery
+ORD0584,9/27/2025,CUS044,Faisalabad,Power Bank,Electronics,3,5200,0,Completed,Cash on Delivery
+ORD0585,10/4/2025,CUS049,Lahore,Desk Lamp,Home,3,2800,0,Completed,Bank Transfer
+ORD0586,10/2/2025,CUS085,Karachi,Mouse,Electronics,1,1800,15,Completed,Cash on Delivery
+ORD0587,5/11/2025,CUS107,Lahore,Pen Set,Stationery,2,500,0,Completed,Bank Transfer
+ORD0588,1/8/2025,CUS059,Quetta,Headphones,Electronics,5,4500,10,Cancelled,Cash on Delivery
+ORD0589,2/9/2025,CUS024,Lahore,Wallet,Accessories,1,1700,0,Completed,Card
+ORD0590,4/26/2025,CUS078,Faisalabad,Keyboard,Electronics,5,3200,0,Completed,Bank Transfer
+ORD0591,8/30/2025,CUS147,Islamabad,Desk Lamp,Home,5,2800,10,Completed,Card
+ORD0592,1/12/2025,CUS131,Quetta,Keyboard,Electronics,2,3200,5,Completed,Cash on Delivery
+ORD0593,9/17/2025,CUS026,Peshawar,Coffee Mug,Home,3,850,0,Cancelled,Cash on Delivery
+ORD0594,1/24/2025,CUS045,Karachi,Desk Lamp,Home,2,2800,5,Cancelled,Cash on Delivery
+ORD0595,11/27/2025,CUS075,Peshawar,Water Bottle,Home,4,1200,15,Completed,Cash on Delivery
+ORD0596,11/30/2025,CUS044,Quetta,Coffee Mug,Home,2,850,15,Completed,Card
+ORD0597,2/12/2025,CUS126,Islamabad,Desk Lamp, Home ,3,2800,15,Pending,Bank Transfer
+ORD0598,6/19/2025,CUS100,Lahore,Backpack,Accessories,5,3800,5,Completed,Cash on Delivery
+ORD0599,3/7/2025,CUS060,Faisalabad,Planner,Stationery,5,900,10,Completed,Bank Transfer
+ORD0600,6/14/2025,CUS071,,Backpack,Accessories,4,3800,10,Completed,Cash on Delivery
+ORD0001,2/5/2025,CUS070,Faisalabad,Desk Lamp,Home,3,2800,10,Completed,Card
+ORD0002,5/6/2025,CUS006,Peshawar,Planner,Stationery,3,900,0,Completed,Bank Transfer
+ORD0003,11/20/2025,CUS039,Faisalabad,Pen Set,Stationery,4,500,15,Completed,Bank Transfer
+ORD0004,6/8/2025,CUS102,Karachi,Backpack,Accessories,2,3800,0,Completed,Card
+ORD0005,7/18/2025,CUS091,Quetta,Mouse,Electronics,1,1800,5,Pending,Bank Transfer
+ORD0006,4/28/2025,CUS048,Quetta,Backpack,Accessories,3,3800,10,Completed,Bank Transfer
+ORD0007,4/11/2025,CUS076,Faisalabad,Coffee Mug,Home,5,850,15,Pending,Cash on Delivery
+ORD0008,2/4/2025,CUS141,Lahore,Water Bottle,Home,1,1200,5,Completed,Card
+ORD0009,8/15/2025,CUS098,Faisalabad,Planner,Stationery,2,900,0,Cancelled,Cash on Delivery
+ORD0010,1/14/2025,CUS014,Islamabad,Desk Lamp,Home,2,2800,0,Completed,Card
+ORD0011,7/2/2025,CUS030,Faisalabad,Keyboard,Electronics,1,3200,0,Completed,Cash on Delivery
+ORD0012,3/13/2025,CUS003,Peshawar,Desk Lamp,Home,4,2800,15,Completed,Cash on Delivery

@@ -1,0 +1,39 @@
+PYTHON ONLINE STORE SALES ANALYSIS
+
+Source: AI-generated synthetic practice data created for Ali Hamza.
+No third-party dataset or real customer information was used.
+You may share this project data; clearly label it synthetic.
+
+GRAIN: One row represents one order, with one product type per order.
+Quantity is the number of units in that order. This is deliberately simpler
+than the previous multi-table SQL project. Do not join these two datasets.
+Period: January to December 2025. All prices are in PKR.
+600 distinct order IDs; raw CSV includes 12 extra exact duplicate records.
+
+COLUMNS
+order_id: Unique fictional order identifier before duplicate records.
+order_date: Order date as YYYY-MM-DD text; convert to datetime in pandas.
+customer_id: Fictional customer identifier; repeat customers are valid.
+city: Customer city. Some values are missing or have case/space issues.
+product: Ordered product name.
+category: Product category; some labels have extra spaces.
+quantity: Positive whole number of units.
+unit_price_pkr: Price per unit BEFORE discount.
+discount_pct: Percentage discount, e.g. 10 means 10%, not 0.10.
+order_status: Completed, Cancelled or Pending.
+payment_method: Cash on Delivery, Card or Bank Transfer; some missing.
+
+RULES
+Gross order amount = quantity * unit_price_pkr.
+Discount amount = gross order amount * discount_pct / 100.
+Order amount after discount = gross order amount - discount amount.
+Sales revenue counts only Completed orders, after discount.
+Cancelled and Pending orders remain useful for order-status analysis.
+Shipping, taxes, refunds and costs are not modeled; revenue is not profit.
+Missing city or payment values mean unknown; do not invent replacements.
+Keep the raw CSV unchanged and perform cleaning on a working DataFrame.
+No analysis results or cleaned answer file are supplied.
+
+LIMITATIONS
+This is a generated training dataset, not a real store or market sample.
+Patterns are artificial and do not support real-world business conclusions.
